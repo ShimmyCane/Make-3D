@@ -8,7 +8,7 @@ Status key: `[ ]` open · `[~]` in progress · `[x]` done · `[?]` waiting on Ji
 
 Change log: `changelog.md`.
 
-Plan and research: `04 AI/Make 3D/research/v2_plan.md` and `trellis2_notes.md`. V1 is the frozen copy in `V1/`.
+Plan and research: `04 AI/Make 3D/research/v2_plan.md` and `trellis2_notes.md`. The `V1/` and `V2/` folders (frozen copies of the earlier apps) have since been removed; git history keeps them.
 
 - [x] Archive V1 (`V1/`, frozen app), Settings > Versions links both ways, separate `make3d.v2.*` storage keys.
 - [x] P1 material spec: `roughness` and `metalness` in the material table; `set_material` operation (history, validated); viewer uses them (`tests/test_materials.js`).

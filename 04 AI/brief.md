@@ -393,6 +393,8 @@ Jimmy: the tank is not a vertical extrusion; some portions should be shallow wit
 
 ## V1 archive and V2 start (2026-11-03)
 
+The `V1/` and `V2/` folders (frozen copies of the earlier apps) have since been removed; git history keeps them.
+
 - **V1** is a frozen copy of the app in `03 Projects/Make 3D/V1/` (index, css, js, vendor). Models, renders, drawings, worlds, tools and tests stay at the root. Settings → Versions opens V1 from V2 and V2 from V1.
 - **V2** is the live app at the root. Storage keys moved to `make3d.v2.*` so the two versions do not share a saved model.
 - **Research:** `04 AI/Make 3D/research/trellis2_notes.md`. TRELLIS.2 uses nvdiffrast, not Three.js, and needs a 24 GB GPU; V2 borrows its staged passes and PBR material model, not the model. The arXiv paper was not readable from this session.

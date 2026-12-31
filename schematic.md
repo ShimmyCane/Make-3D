@@ -1,6 +1,6 @@
 # Make 3D — MVP Schematic
 
-**Status:** idea, round 2 answered · **Updated:** 2026-11-02
+**Status:** built and published; this file records the design round by round · **Updated:** 2026-12-31
 **Based on:** Jimmy's brief, `convo/convo v0.1.md` and `convo/convo v0.2.md`. Where v0.2 differs from the first draft, v0.2 wins (listed in §0). Items marked 🚩 are still open.
 
 ## 0. What changed in round 2
@@ -537,10 +537,10 @@ Source: research `04 AI/Make 3D/research/earth-launches.md`. Request: clearer la
 
 ## §21 Versions (2026-11-03)
 
-- `index.html`, `css/`, `js/`, `vendor/` at the root: **V2**, the live app (`make3d.v2.*` storage).
-- `V1/`: frozen copy of the first app (`make3d.v1.*` storage). Settings → Versions links between them.
+- `index.html`, `viewer.html`, `css/`, `js/`, `vendor/` at the root: the live app (V3; storage keys are still `make3d.v2.*`).
+- The `V1/` and `V2/` folders (frozen copies of the earlier apps) have since been removed; git history keeps them.
 - Projects stay at the root: `models/`, `renders/`, `drawings/`, `worlds/`, `convo/`, `supabase/`, `tools/`, `tests/`.
-- V2 plan and TRELLIS.2 notes: `04 AI/Make 3D/research/`.
+- V2 plan and TRELLIS.2 notes: `04 AI/research/`.
 
 ## 22. Requests, the gather-todo skill, and what to measure next (2026-11-05: built, requests; proposed, analytics)
 
