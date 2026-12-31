@@ -184,7 +184,8 @@ Plan and research: `04 AI/Make 3D/research/v2_plan.md` and `trellis2_notes.md`. 
 - [ ] Jimmy signs in through the Library and saves a test request in the browser (not checked from this session: the sign-in needs the email code).
 - [ ] Jimmy decides on analytics: first-party `m3d_events` table, as in schematic §22, or no tracking.
 - [ ] Split the 37 MB sample bundle so a project loads on demand (the real start-up cost).
-- [ ] Fix the `platform_is_owner` mentions in `001` and `002` so they match the live policies.
+- [x] Repo SQL `001` to `003` all use `public.platform_is_owner()`.
+- [ ] Apply the shared owner check to the live `m3d_` policies.
 
 ## Front page split (2026-11-05)
 
