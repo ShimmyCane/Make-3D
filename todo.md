@@ -8,7 +8,7 @@ Status key: `[ ]` open · `[~]` in progress · `[x]` done · `[?]` waiting on Ji
 
 Change log: `changelog.md`.
 
-Plan and research: `04 AI/Make 3D/research/v2_plan.md` and `trellis2_notes.md`. V1 is the frozen copy in `V1/`.
+Plan and research: `04 AI/Make 3D/research/v2_plan.md` and `trellis2_notes.md`. The `V1/` and `V2/` folders (frozen copies of the earlier apps) have since been removed; git history keeps them.
 
 - [x] Archive V1 (`V1/`, frozen app), Settings > Versions links both ways, separate `make3d.v2.*` storage keys.
 - [x] P1 material spec: `roughness` and `metalness` in the material table; `set_material` operation (history, validated); viewer uses them (`tests/test_materials.js`).
@@ -184,7 +184,8 @@ Plan and research: `04 AI/Make 3D/research/v2_plan.md` and `trellis2_notes.md`. 
 - [ ] Jimmy signs in through the Library and saves a test request in the browser (not checked from this session: the sign-in needs the email code).
 - [ ] Jimmy decides on analytics: first-party `m3d_events` table, as in schematic §22, or no tracking.
 - [ ] Split the 37 MB sample bundle so a project loads on demand (the real start-up cost).
-- [ ] Fix the `platform_is_owner` mentions in `001` and `002` so they match the live policies.
+- [x] Repo SQL `001` to `003` all use `public.platform_is_owner()`.
+- [ ] Apply the shared owner check to the live `m3d_` policies.
 
 ## Front page split (2026-11-05)
 

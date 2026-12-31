@@ -5,7 +5,7 @@ Purpose: a browser-based 3D sandbox where the **JSON file is the model**. Object
 - Design (MVP): `schematic.md`
 - To-do log: `todo.md`
 - Q&A history: `convo/` (never compact; start a new version instead). Open questions: `convo/convo v0.1.md`.
-- AI notes: `04 AI/Make 3D/brief.md` and `lessons.md`
+- AI notes: `04 AI/brief.md` and `lessons.md`
 - Shared conventions: root `CLAUDE.md` (public repo, privacy)
 
 How to run: open `index.html` in a browser (no server or build). It is the light front page (categories, requests); it loads no 3-D engine and no sample models. Picking a project opens `viewer.html?model=<id>`, the 3-D viewer. Also works from GitHub Pages.

@@ -1,6 +1,6 @@
 # Make 3D: change log
 
-Two versions of the page are kept side by side:
+The `V1/` and `V2/` folders (frozen copies of the earlier apps) have since been removed; git history keeps them. This log describes them as they were when written.
 
 - **V1**: the first app, frozen in `V1/` (its own copy of the page, CSS, JS and vendored Three.js). It keeps its own saved state (`make3d.v1.*`).
 - **V2**: the live app at the root (`index.html`, `css/`, `js/`). The UI is the same as V1, with one new Settings block (Material) and two new export and version links. The engine underneath is new.
@@ -11,7 +11,7 @@ Projects (models, renders, drawings, worlds, tools and tests) stay at the root a
 
 | Area | What changed | Where |
 |---|---|---|
-| Versions | V1 archived; Settings > Versions links V1 and V2 both ways | `index.html`, `V1/index.html` |
+| Versions | V1 archived; Settings > Versions links V1 and V2 both ways | `index.html` |
 | Storage | V2 uses `make3d.v2.*` keys, so V1 and V2 never share a saved model | `js/ui/app.js` |
 | Materials (P1) | Roughness and metalness in the material table; `set_material` operation, in history and validated | `js/core/schema.js`, `js/core/geometry.js`, `js/core/rules.js`, `js/viewer/viewer.js` |
 | Patterns (P2, P2c) | Canvas-free textures: wood, tile, stripe, leaf. One cached texture per pattern | `js/core/patterns.js`, `js/viewer/viewer.js` |

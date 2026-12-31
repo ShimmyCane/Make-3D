@@ -1,5 +1,7 @@
 # Make 3D V2: plan (2026-11-03)
 
+The `V1/` and `V2/` folders (frozen copies of the earlier apps) have since been removed; git history keeps them.
+
 **Rule:** the UI stays as V1 (same panels, same Library, same gear panel). Only the engine changes. Each increment below ends with the app still running and V1 still opening from Settings.
 
 ## Done today

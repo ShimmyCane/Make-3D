@@ -2,9 +2,10 @@
 -- One row per "New request" saved on the front page: what the owner would like a 3-D model of, in which category.
 -- The gather-todo skill (.claude/skills/gather-todo) reads the rows with status 'new', writes them into todo.md,
 -- and deletes each row once it is on the list.
--- Access: owner only, the same rule as public.m3d_scene_log and public.m3d_scenes: the signed-in email is the owner's.
--- Applied as migration "m3d_requests" on 2026-11-05. (002 and 001 name public.platform_is_owner(), which this project
--- does not have; the live policies use the email check below. Keep the three in step.)
+-- Access: owner only, the same rule as public.m3d_scene_log and public.m3d_scenes (public.platform_is_owner; the
+-- signed-in user must be listed in public.platform_owners). Run 04 AI/Supabase/platform_owner.sql (Index repo) first.
+-- Table applied as migration "m3d_requests" on 2026-11-05. The live policy may differ from this file until it is
+-- recreated from it.
 
 create table if not exists public.m3d_requests (
   id uuid primary key default gen_random_uuid(),
@@ -20,8 +21,8 @@ alter table public.m3d_requests enable row level security;
 revoke all on public.m3d_requests from anon;
 
 create policy "owner full access" on public.m3d_requests for all to authenticated
-  using ((auth.jwt() ->> 'email') = 'splusystudio@gmail.com')
-  with check ((auth.jwt() ->> 'email') = 'splusystudio@gmail.com');
+  using (public.platform_is_owner())
+  with check (public.platform_is_owner());
 
 insert into public.table_index (table_name, project, purpose) values
   ('m3d_requests', 'Make 3D', 'New 3-D model requests from the front page: category, description, status (new, to_do, done); the gather-todo skill moves them to todo.md and deletes the rows')

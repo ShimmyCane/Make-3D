@@ -134,7 +134,7 @@ Each scene version now lives as a row in `public.m3d_scene_log` (Architecture pr
 
 - **Done:** V01 to V16 and V2.1 to V2.5 built, drawn and merged (#40, #41). Scene log table live, with the upload button in the app (#43, #45). Lessons consolidated in `04 AI/lessons_pool.md`.
 - **Needs Jimmy:** (1) check the room sizes (156 × 216 in, 14 in cubes, 96 in ceiling); (2) the TV position conflict between the photos (near unit in V2.2, far unit in V16); (3) sign in on the iPad and tap **Save all scenes to the log**, then confirm 25 rows appear.
-- **Not acted on yet:** the viewer "hide walls and ceiling" toggle (a viewer change); moving the owner's email out of the public migrations into a config row; the PR #44 loader, which the log button now makes optional.
+- **Not acted on yet:** the viewer "hide walls and ceiling" toggle (a viewer change); moving the live policies to the shared owner check; the PR #44 loader, which the log button now makes optional.
 - **Further work is not queued.** Nothing else will be done until Jimmy answers the items above or asks for a change.
 
 ## Kitchen mockup from photos (V01 to V10, 2026-11-02)
@@ -392,6 +392,8 @@ Jimmy: the tank is not a vertical extrusion; some portions should be shallow wit
 - **Used by:** `tools/cornice.js` (V01 blockout, V02 traced profile). Its outline numbers were read by a summary query, not copied point by point.
 
 ## V1 archive and V2 start (2026-11-03)
+
+The `V1/` and `V2/` folders (frozen copies of the earlier apps) have since been removed; git history keeps them.
 
 - **V1** is a frozen copy of the app in `03 Projects/Make 3D/V1/` (index, css, js, vendor). Models, renders, drawings, worlds, tools and tests stay at the root. Settings → Versions opens V1 from V2 and V2 from V1.
 - **V2** is the live app at the root. Storage keys moved to `make3d.v2.*` so the two versions do not share a saved model.
